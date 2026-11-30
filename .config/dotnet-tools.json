@@ -4,12 +4,16 @@
   "tools": {
     "docfx": {
       "version": "2.81.0",
-      "commands": ["docfx"],
+      "commands": [
+        "docfx"
+      ],
       "rollForward": false
     },
     "dotnet-stryker": {
-      "version": "5.1.0",
-      "commands": ["dotnet-stryker"],
+      "version": "5.2.0",
+      "commands": [
+        "dotnet-stryker"
+      ],
       "rollForward": false
     }
   }
