@@ -8,6 +8,7 @@
         <ProjectReference Include="..\A2A.Server\A2A.Server.csproj"/>
     </ItemGroup>
     <ItemGroup>
+        <PackageReference Include="AWSSDK.Core" />
         <PackageReference Include="AWSSDK.S3"/>
     </ItemGroup>
     <ItemGroup>
