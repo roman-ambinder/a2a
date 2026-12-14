@@ -11,6 +11,7 @@
         <ProjectReference Include="..\A2A.Server.AspNetCore\A2A.Server.AspNetCore.csproj"/>
     </ItemGroup>
     <ItemGroup>
+        <PackageReference Include="Google.Protobuf" />
         <PackageReference Include="Grpc.AspNetCore.Server"/>
     </ItemGroup>
     <ItemGroup>
